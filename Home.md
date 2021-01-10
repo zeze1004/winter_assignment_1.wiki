@@ -84,4 +84,9 @@ singular matrix는 역행렬이 존재하지 않는 행렬을 뜻한다.
 
 따라서 행렬식을 구하는 함수인 `np.linalg.det()`의 return 값이 0이면 singular matrix임을 알 수 있다.
 
-arr
+#### 예)
+```python
+array = np.array([[1,2,3],[4,5,6],[7,8,9]])
+np.linalg.det(array)
+>> 0.0
+```
